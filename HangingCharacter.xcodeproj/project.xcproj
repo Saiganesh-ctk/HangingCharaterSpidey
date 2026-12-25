@@ -11,7 +11,8 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "WebReminder", "target-membership": [ "HangingCharacter" ] },
+    { "path": "Script.sh", "target-membership": [ "HangingCharacter/resources" ] },
+    { "path": ".gitignore", "target-membership": [ "HangingCharacter/compile-sources" ] },
     {
       "kind": "group",
       "name": "Products",
@@ -19,6 +20,7 @@
         { "path": "<PRODUCTS>/HangingCharacter.app", "id": "000000000000000000000120", "type": "wrapper.application", "index": false },
       ],
     },
+    { "kind": "folder", "path": "WebReminder", "target-membership": [ "HangingCharacter" ] },
   ],
   "targets": [
     {
